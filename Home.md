@@ -27,4 +27,4 @@ ec2-user$ cd JHU2016Labs-master
 ec2-user$ jupyter notebook --port=19999
 ```
 * finally, open your browser and load the page: http://localhost:19999
-* you can now start the lab. If you have any question please ask
+* In the browser click on the file IntroductionToBayesianInference.ipynb. If you have any question please ask.
