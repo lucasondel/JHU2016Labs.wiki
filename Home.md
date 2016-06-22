@@ -2,10 +2,10 @@
 
 ## Instructions
 
-* clone the current repository into your working space  
+* download the file https://raw.githubusercontent.com/iondel/JHU2016Labs/master/ws16.pem.txt and change its access policy
 ```
-$ git clone https://github.com/iondel/JHU2016Labs.git
-$ cd JHu2016Labs
+$ wget https://raw.githubusercontent.com/iondel/JHU2016Labs/master/ws16.pem.txt
+$ chmod 600 ws16.pem.txt
 ```
 
 * choose a machine in the following spreadsheet (choose the one that has empty entry in the column name and write your name/nick there to "take it over") https://goo.gl/0uA8gq and note its IP address
@@ -15,13 +15,16 @@ $ cd JHu2016Labs
 $ ssh -L 19999:localhost:19999 -i ws16.pem.txt ec2-user@<machine-ip>
 ```
 
-* start the Jupyter notebook
+* In the remote session download the laboratory files:  
 ```
-$ jupyter --port=19999
+ec2-user$ wget https://github.com/iondel/JHU2016Labs/archive/master.zip 
+ec2-user$ unzip master.zip
+ec2-user$ cd master
 ```
 
-* finally, open your browser and load the given URL
+* start the Jupyter notebook
 ```
-http://localhost:19999
+ec2-user$ jupyter notebook --port=19999
 ```
+* finally, open your browser and load the page: http://localhost:19999
 * you can now start the lab. If you have any question please ask
