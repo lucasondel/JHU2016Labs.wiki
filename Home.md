@@ -19,7 +19,7 @@ $ ssh -L 19999:localhost:19999 -i ws16.pem.txt ec2-user@<machine-ip>
 ```
 ec2-user$ wget https://github.com/iondel/JHU2016Labs/archive/master.zip 
 ec2-user$ unzip master.zip
-ec2-user$ cd master
+ec2-user$ cd JHU2016Labs-master
 ```
 
 * start the Jupyter notebook
